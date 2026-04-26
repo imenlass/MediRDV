@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MediRDV" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/medi_green_dark</item>
+        <item name="colorPrimaryDark">@color/medi_green_dark</item>
+        <item name="colorAccent">@color/medi_orange</item>
+        <item name="android:statusBarColor">@color/medi_green_dark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+</resources>

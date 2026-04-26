@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="medi_green_dark">#0E4A38</color>
+    <color name="medi_green">#15614A</color>
+    <color name="medi_green_light">#D4E8DF</color>
+    <color name="medi_mint">#E8F3EE</color>
+    <color name="medi_orange">#E86A33</color>
+    <color name="medi_orange_light">#FDE7DB</color>
+    <color name="medi_input_bg">#F8FAFC</color>
+    <color name="medi_input_text">#0F172A</color>
+    <color name="medi_input_hint">#94A3B8</color>
+    <color name="medi_text_primary">#0F172A</color>
+    <color name="medi_text_secondary">#64748B</color>
+    <color name="medi_border">#E2E8F0</color>
+    <color name="medi_error">#DC2626</color>
+    <color name="medi_bg">#F7FAF9</color>
+    <color name="medi_strength_track">#E2E8F0</color>
+    <color name="medi_strength_weak">#EF4444</color>
+    <color name="medi_strength_fair">#F59E0B</color>
+    <color name="medi_strength_good">#FACC15</color>
+    <color name="medi_strength_strong">#22C55E</color>
+    <color name="medi_check_inactive">#94A3B8</color>
+</resources>
